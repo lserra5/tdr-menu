@@ -1,0 +1,6 @@
+{
+  "name": "Què mengem avui?",
+  "description": "Una aplicació intel·ligent per crear plats saludables i equilibrats a partir dels ingredients que tens a casa segons el Plat Saludable de de Harvard",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
